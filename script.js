@@ -88,5 +88,6 @@ $("mvx").onclick=closeMV;$("mvp").onclick=function(){pl?pause():play()};$("mvr")
 mv.onclick=function(e){if(e.target==mv)closeMV()};
 document.addEventListener("keydown",function(e){if(e.key=="Escape"&&mv.classList.contains("on"))closeMV()});
 $("mn").onclick=function(){document.querySelector("header").classList.toggle("open")};$("mp").onclick=function(e){if(e.target.tagName=="A")document.querySelector("header").classList.remove("open")};
+window.fsRefresh=render;
 render();
 })();
