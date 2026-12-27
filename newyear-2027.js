@@ -1,6 +1,6 @@
 // Happy New Year 2027 থিম: ১ ডিসেম্বর ২০২৬ থেকে চালু, ১ ফেব্রুয়ারি ২০২৭ শুরু হলেই বন্ধ
 (function () {
-  var START = new Date(2026, 11, 1);   // মাস ০ থেকে গোনা হয়: 11 = ডিসেম্বর
+  //var START = new Date(2026, 11, 1);   // মাস ০ থেকে গোনা হয়: 11 = ডিসেম্বর
   var END = new Date(2027, 1, 1);      // 1 = ফেব্রুয়ারি
   var now = new Date();
   if (now < START || now >= END) return;
